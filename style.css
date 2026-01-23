@@ -1,0 +1,138 @@
+
+*{
+    margin: 0; /* Remove margens padrao */
+    padding: 0; /* Remove paddings padrao */
+    box-sizing: border-box; /* Define box-sizing para border-box */
+    font-family: "Roboto", sans-serif; /* Define a fonte padrão para Roboto */
+    outline: none; /* Remove contorno ao focar em elementos */
+}
+body{
+    background-color: rgb(100, 205, 254); /* Cor de fundo azul claro */
+}
+
+.logo{
+    width: 200px; /* Largura da logo */
+    display: block; /* Exibe como bloco para aplicar margin */
+    margin: 20px auto; /* Centraliza horizontalmente com margem superior */
+
+}
+
+main{
+    width: 375px; /* Largura fixa do container principal */
+    background: white; /* Fundo branco */
+    border-radius: 20px; /* Bordas arredondadas */
+    margin: 0 auto 40px; /* Centraliza horizontalmente */
+    padding: 44px 24px 23px; /* Espaçamento interno */
+}
+
+label{
+    color: #777777; /* Cor do texto cinza */
+    font-weight: 400; /* Peso da fonte normal */
+    font-size: 14px; /* Tamanho da fonte */
+}
+
+select, input{
+    background: #FFFFFF; /* Fundo branco */
+    border: 1px solid #BBBBBB; /* Borda cinza clara */
+    border-radius: 4px; /* Bordas arredondadas */
+    height: 48px; /* Altura fixa do select */
+    width: 100%; /* Largura total do container pai */
+    margin-bottom: 24px; /* Espaçamento entre os selects */
+    appearance: none; /* Remove default arrow */
+    padding-left: 18px; /* Espaçamento interno à esquerda */
+    font-weight: 700; /* Peso da fonte negrito */
+    font-size: 16px; /* Tamanho da fonte */
+    color: #555555; /* Cor do texto cinza escuro */
+    cursor: pointer; /* Cursor de ponteiro ao passar o mouse */
+}
+input{
+    cursor: text; /* Cursor de texto ao passar o mouse */
+}
+button {
+    background:  rgb(72, 176, 224); /* Fundo azul claro */
+    border-radius: 5px;
+    width: 100%; /* Largura total do container pai */
+    border: none; /* Remove borda padrão */
+    height: 48px; /* Altura fixa do botão */
+    color: white; /* Cor do texto branco */
+    font-weight: 700; /* Peso da fonte negrito */
+    font-size: 18px; /* Tamanho da fonte */
+    cursor: pointer; /* Cursor de ponteiro ao passar o mouse */
+
+}
+
+button:hover{
+    opacity: 0.8; /* Efeito de opacidade ao passar o mouse */
+    
+}
+
+button:active{
+    opacity: 0.6; /* Efeito de opacidade ao clicar */
+}
+
+section{
+    border: 1px solid #BBBBBB; /* Borda cinza clara */
+    border-radius: 20px; /* Bordas arredondadas */
+    margin-top: 36px; /* Espaçamento superior */
+    padding: 12px;
+
+    display: flex; /* Usa flexbox para layout */
+    flex-direction: column; /* Direção da coluna */
+    align-items: center; /* Centraliza itens horizontalmente */
+}
+
+.arrow-img{
+    margin: 15px;
+
+}
+
+.currency-box{
+    display: flex; /* Usa flexbox para layout */
+    flex-direction: column; /* Direção da coluna */
+    align-items: center; /* Centraliza itens verticalmente */
+    gap: 4px; /* Espaçamento entre os itens */
+}
+.currency{
+    font-weight: 400; /* Peso da fonte normal */
+    font-size: 14px; /* Tamanho da fonte */
+    color: #777777; /* Cor do texto cinza */
+}
+
+.currency-value, .currency-value-to-convert{
+    font-weight: 700; /* Peso da fonte negrito */
+    font-size: 20px; /* Tamanho da fonte */
+    color: #555555; /* Cor do texto cinza escuro */
+}
+
+/* ----------------------------- */
+/* BACKGROUND */
+/* ----------------------------- */
+
+.background {
+    position: fixed;
+    z-index: -1;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.conteudo-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mascara-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    background: linear-gradient(
+        109deg,
+        rgba(10, 12, 16, 0.99) 15%,
+        rgba(10, 12, 16, 0.7) 50%,
+        rgba(10, 12, 16, 0.99) 85%
+    );
+}
